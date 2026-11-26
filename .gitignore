@@ -1,2 +1,4 @@
 Build/
-PNGIcons/
+render.png
+render.properties
+.vscode/settings.json
